@@ -47,11 +47,6 @@ A modern frontend application for browsing and managing books with a clean UI an
 
 ---
 
-## 📊 GitHub Stats
-![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
----
-
 ## 📫 Contact Me
 - LinkedIn: https://www.linkedin.com/in/ahmed-mohamed-b54bb336a/
 - Email: ahmed.muhamed.tech@gmail.com
